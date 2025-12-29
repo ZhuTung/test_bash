@@ -1,0 +1,10 @@
+2025-12-29 09:00:01 INFO Server started successfully
+2025-12-29 09:01:15 INFO User "ZT" logged in
+2025-12-29 09:02:03 ERROR Failed to connect to database
+2025-12-29 09:02:10 INFO Retrying database connection
+2025-12-29 09:02:20 SUCCESS Database connection established
+2025-12-29 09:03:45 WARNING Disk usage at 85%
+2025-12-29 09:04:00 ERROR Failed to send email notification
+2025-12-29 09:05:12 INFO Scheduled backup completed
+2025-12-29 09:06:30 SUCCESS Email sent to admin@example.com
+2025-12-29 09:07:05 INFO User "ZT" logged out
